@@ -1,3 +1,5 @@
+## Composition
+
 Chairs: Gobe Hobona (OGC), Simon Cox (CSIRO)
 
 Working Group Representatives:
@@ -10,7 +12,7 @@ Working Group Representatives:
 * WCS SWG - Stephan Meißl (EOX)
 
 
-Extract from Charter:
+## Extract from Charter
 
 The composition of the OGC-NA will be as follows:
 
