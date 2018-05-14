@@ -9,6 +9,7 @@ Working Group Representatives:
 * GeoPackage SWG - Keith Ryden (ESRI)
 * WCS SWG - Stephan Meißl (EOX)
 
+
 Extract from Charter:
 
 The composition of the OGC-NA will be as follows:
