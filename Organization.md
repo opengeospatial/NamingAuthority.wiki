@@ -10,6 +10,7 @@ Working Group Representatives:
 * CRS SWG - Mark Hedley (Met Office)
 * EO-PMOS SWG - Yves Coene (Spacebel)
 * GeoPackage SWG - Keith Ryden (ESRI)
+* Point Cloud DWG - Stan Tillman (Hexagon)
 * WCS SWG - Stephan Meißl (EOX)
 * WPS SWG - Benjamin Proß (52°North)
 * Smart Cities DWG - 
