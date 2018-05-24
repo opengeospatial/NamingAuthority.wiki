@@ -10,6 +10,7 @@ Working Group Representatives:
 * EO-PMOS SWG - Yves Coene (Spacebel)
 * GeoPackage SWG - Keith Ryden (ESRI)
 * WCS SWG - Stephan Meißl (EOX)
+* WPS SWG - Benjamin Proß (52°North)
 
 
 ## Extract from Charter
