@@ -4,6 +4,7 @@ Chairs: Gobe Hobona (OGC), Simon Cox (CSIRO)
 
 Working Group Representatives:
 
+* 3DIM DWG - 
 * Coverages DWG - Stephan Meißl (EOX)
 * CRS DWG - Keith Ryden (ESRI)
 * CRS SWG - Mark Hedley (Met Office)
@@ -11,7 +12,7 @@ Working Group Representatives:
 * GeoPackage SWG - Keith Ryden (ESRI)
 * WCS SWG - Stephan Meißl (EOX)
 * WPS SWG - Benjamin Proß (52°North)
-
+* Smart Cities DWG - 
 
 ## Extract from Charter
 
