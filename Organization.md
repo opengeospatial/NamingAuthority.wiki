@@ -9,6 +9,7 @@ Working Group Representatives:
 * CRS DWG - Keith Ryden (ESRI)
 * CRS SWG - Mark Hedley (Met Office)
 * EO-PMOS SWG - Yves Coene (Spacebel)
+* Marine DWG - Jonathan Pritchard (IIC Technologies)
 * GeoPackage SWG - Keith Ryden (ESRI)
 * Point Cloud DWG - Stan Tillman (Hexagon)
 * WCS SWG - Stephan Meißl (EOX)
