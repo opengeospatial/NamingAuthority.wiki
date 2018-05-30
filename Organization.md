@@ -11,6 +11,7 @@ Working Group Representatives:
 * EO-PMOS SWG - Yves Coene (Spacebel)
 * Marine DWG - Jonathan Pritchard (IIC Technologies)
 * GeoPackage SWG - Keith Ryden (ESRI)
+* IndoorGML SWG - Kyong-Sook Kim (AIST)
 * Point Cloud DWG - Stan Tillman (Hexagon)
 * WCS SWG - Stephan Meißl (EOX)
 * WPS SWG - Benjamin Proß (52°North)
