@@ -34,7 +34,7 @@ Below is an example of how the persistent URI of SOS 2.0 (http://www.opengis.net
                                                 <gco:Date>2012-04-20</gco:Date>
                                             </date>
                                             <dateType>
-                                                <gmd:CI_DateTypeCode codeList="http://www.isotc211.org/2005/resources/codeList.xml#CI_DateTypeCode" codeListValue="published"/>
+                                                <gmd:CI_DateTypeCode codeList="http://www.isotc211.org/2005/resources/codeList.xml#CI_DateTypeCode" codeListValue="publication"/>
                                             </dateType>
                                         </gmd:CI_Date>
                                     </gmd:date>
@@ -75,7 +75,7 @@ Below is an example of how the persistent URI of SOS 2.0 (http://www.opengis.net
                                                 <gco:Date>2012-04-20</gco:Date>
                                             </date>
                                             <dateType>
-                                                <gmd:CI_DateTypeCode codeList="http://www.isotc211.org/2005/resources/codeList.xml#CI_DateTypeCode" codeListValue="published"/>
+                                                <gmd:CI_DateTypeCode codeList="http://www.isotc211.org/2005/resources/codeList.xml#CI_DateTypeCode" codeListValue="publication"/>
                                             </dateType>
                                         </gmd:CI_Date>
                                     </gmd:date>
