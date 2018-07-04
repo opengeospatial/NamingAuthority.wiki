@@ -21,7 +21,7 @@ Below is an example of how the persistent URI for WMS 1.3.x (http://www.opengis.
             <gco:CharacterString>OGC WMS Example Server</gco:CharacterString>
         </gmd:name>
         <gmd:description>
-            <gco:CharacterString>OGC WMS Reference Server. Map data derived from Ordnance Survey OpenData products licensed under the Open Government Licence. Contains OS data Â© Crown copyright and database right 2018. Hosted by http://metaspatial.net</gco:CharacterString>
+            <gco:CharacterString>OGC WMS Example Server. Map data derived from Ordnance Survey OpenData products licensed under the Open Government Licence. Contains OS data © Crown copyright and database right 2018. Hosted by http://metaspatial.net</gco:CharacterString>
         </gmd:description> 
         <gmd:function>
             <gmd:CI_OnLineFunctionCode codeList="http://schemas.opengis.net/iso/19139/20070417/resources/codelist/gmxCodelists.xml#CI_OnLineFunctionCode" codeListValue="search">search</gmd:CI_OnLineFunctionCode>
