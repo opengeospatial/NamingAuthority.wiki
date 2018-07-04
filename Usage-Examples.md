@@ -1,6 +1,6 @@
 # Introduction
 
-This page provides examples of how OGC names can be used in metadata, data and other resources.
+This page provides informative examples of how OGC names can be used in metadata, data and other resources.
 
 # ISO 19139 Metadata - CI_OnlineResource element
 
