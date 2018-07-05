@@ -4,7 +4,7 @@ This page provides informative examples of how OGC names can be used in metadata
 
 # ISO 19139 Metadata
 
-Below is an example of how the persistent URI of SOS 2.0 (http://www.opengis.net/doc/IS/SOS/2.0) could be used within ISO 19139 metadata. The structure of the persistent URIs is presented in OGC 09-047r3 on the [OGC-NA policies web page](http://www.opengeospatial.org/standards/na). Note as well that this example includes two reports, one for compliance to the SOS 2.0 standard and another for compliance to SOS Observation Retrieval by ID conformance class (http://www.opengis.net/spec/SOS/2.0/conf/obsByIdRetrieval). The same approach could be applied to individual requirements in a conformance class as well.
+Below is an example of how the persistent URI of SOS 2.0 conformance classes could be used within ISO 19139 metadata. The structure of the persistent URIs is presented in OGC 10-103 on the [OGC-NA policies web page](http://www.opengeospatial.org/standards/na). Note as well that this example includes two reports, one for  the SOS 2.0 Core conformance class (http://www.opengis.net/spec/SOS/2.0/conf/core) and another for the SOS Observation Retrieval by ID conformance class (http://www.opengis.net/spec/SOS/2.0/conf/obsByIdRetrieval). The referencing of the conformance classes uses gmx:Anchor elements as per [Technical Guidance for the implementation of INSPIRE dataset and service metadata based on ISO/TS 19139:2007](https://inspire.ec.europa.eu/id/document/tg/metadata-iso19139). The same approach could be applied to individual requirements in a conformance class as well.
 
 ```xml
  <gmd:dataQualityInfo>
