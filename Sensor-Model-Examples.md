@@ -1,3 +1,4 @@
+Below are example of sensor models (OGC Portal access required)
 * [CSM_RPC00B](https://portal.opengeospatial.org/files/?artifact_id=79030)  	 
 * [PHR_RPC00B_I](https://portal.opengeospatial.org/files/?artifact_id=79032)
 * [PHR_RPC00B_PHR1B_PMS-N_201512240021586_SEN_2790528101-001_I](https://portal.opengeospatial.org/files/?artifact_id=79034)
