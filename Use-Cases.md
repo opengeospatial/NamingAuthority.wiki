@@ -1,4 +1,4 @@
-The following are examples of use cases of the OGC Definitions Server and the registers it contains.
+The following are examples of use cases of the OGC Definitions Server, based on the registers it contains.
 
 * UC1: Harmonizing observational data collected by different sensors from different manufacturers
 * - Step 1
