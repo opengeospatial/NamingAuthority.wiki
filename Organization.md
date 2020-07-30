@@ -1,8 +1,8 @@
 ## Composition
 
-Chairs: Gobe Hobona (OGC)
+Chairs: Gobe Hobona (OGC), Erik Stubkjær (Aalborg University, Dept. of Planning)
 
-OGC Definitions Server Technical Lead - Rob Atkinson (Metalinkage)
+OGC Definitions Server Technical Lead - Rob Atkinson (OGC & Metalinkage)
 
 Chair Emeritus: Simon Cox (CSIRO)
 
