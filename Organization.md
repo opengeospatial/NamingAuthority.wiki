@@ -29,7 +29,7 @@ Working Group Representatives:
 * WMS SWG - Joan Maso (CREAF)
 * WCS SWG - Stephan Meißl (EOX)
 * WPS SWG - Benjamin Proß (52°North)
-* Smart Cities DWG - 
+
 
 ## Extract from Charter
 
